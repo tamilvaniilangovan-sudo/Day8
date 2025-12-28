@@ -1,0 +1,38 @@
+1.package FltList;
+  import java.util.ArrayList;
+  import java.util.List;
+
+  public class FloatListExample {
+
+	public static void main(String[] args) {
+		List<Float> numbers = new ArrayList<>();
+
+        numbers.add(10.5f);
+        numbers.add(20.75f);
+        numbers.add(30.25f);
+        numbers.add(40.0f);
+        System.out.println("Floating values in the list:");
+        for (Float num : numbers) {
+            System.out.println(num);
+        }
+    }
+}
+
+2.
+package FltList;
+public class ExceptionExample {
+ public static void main(String[] args) {
+        try {
+            int a = 10;
+            int b = 0;
+            int result = a / b;   // Exception occurs here
+            System.out.println(result);
+
+        } catch (ArithmeticException e) {
+            System.out.println("Cannot divide by zero");
+
+        } finally {
+            System.out.println("Program execution completed");
+        }
+    }
+}
